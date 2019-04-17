@@ -25,6 +25,6 @@ Line 2: the item you want to sell TODO: add lookup table
 
 Line 3: the amount per sell or buy
 
-Line 4: the cost to buy or sell
+Line 4: the cost to buy or sell TODO: B/S guide
 
 ## Using a sign shop.
