@@ -13,7 +13,7 @@ A sign shop is a sign placed on a chest that can sell items to players. They are
 ### Setup
 1. The Chest
 
-This should be placed somewhere you can only access it. One side of it should be accessible for the sign.
+This should be placed somewhere you can only access it. One side of it needs to be accessible for the sign.
 
 2. The Sign
 
