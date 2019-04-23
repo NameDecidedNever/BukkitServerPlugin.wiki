@@ -17,14 +17,14 @@ This should be placed somewhere you can only access it. One side of it needs to 
 
 2. The Sign
 
-This is the hardest step. The Sign should be formated like so:
+This is the hardest step. The Sign should be formatted like so:
 
-Line 1: your username OR account number
+Line 1: your username OR account number(Not recommended you use this, don't share this with others)
 
 Line 2: the item you want to sell TODO: add lookup table
 
 Line 3: the amount per sell or buy
 
-Line 4: the cost to buy or sell TODO: B/S guide
+Line 4: The cost to buy or sell this item. Separate prices with a ':' EXAMPLE: "B 5: 8 S" or "S8:B5"
 
 ## Using a sign shop.
