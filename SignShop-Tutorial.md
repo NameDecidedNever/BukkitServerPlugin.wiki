@@ -36,8 +36,11 @@ Put the items in the chest and you're done!
 ## Using a sign shop.
 
 Right click:
+
 Right click will buy from the sign once.
 
 Left Click:
+
 Left click will sell to the sign once.
+
 _**Note**: the amount of items bought or sold at once is dictated by the sign_
