@@ -19,7 +19,7 @@ This should be placed somewhere you can only access it. One side of it needs to 
 
 This is the hardest step. The sign can be placed on any side of the chest except the bottom. If on the top it should have its stick facing down. The Sign should be formatted like so:
 
-**Line 1:** Your username OR account number_(Not recommended you use this, don't share this with others)_
+**Line 1:** Your username OR account number (Not recommended you use this, don't share your account number with others)
 
 **Line 2:** The item you want to sell TODO: add lookup table
 
