@@ -29,6 +29,9 @@ This is the hardest step. The sign can be placed on any side of the chest except
 
 After placing the sign your name on the sign should turn green to signify it working. Right clicking it should you "This is your shop"
 
+3. Fill the Chest
+Put the items in the chest and you're done!
+
 ## Using a sign shop.
 
 Right click:
