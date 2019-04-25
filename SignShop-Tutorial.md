@@ -19,13 +19,13 @@ This should be placed somewhere you can only access it. One side of it needs to 
 
 This is the hardest step. The sign can be placed on any side of the chest except the bottom. If on the top it should have its stick facing down. The Sign should be formatted like so:
 
-Line 1: Your username OR account number(Not recommended you use this, don't share this with others)
+**Line 1:** Your username OR account number_(Not recommended you use this, don't share this with others)_
 
-Line 2: The item you want to sell TODO: add lookup table
+**Line 2:** The item you want to sell TODO: add lookup table
 
-Line 3: The amount per sell or buy (More than 1 will not double the cost)
+**Line 3:** The amount per sell or buy _(More than 1 will not double the cost)_
 
-Line 4: The cost to buy or sell this item. Separate prices with a ':' EXAMPLE: "B 5: 8 S" or "S8:B5" as long as their is a B and a number on one side and a S and a number on the other it will work.
+**Line 4:** The cost to buy or sell this item. Separate prices with a ':' EXAMPLE: "B 5: 8 S" or "S8:B5" as long as their is a B and a number on one side and a S and a number on the other it will work.
 
 After placing the sign your name on the sign should turn green to signify it working. Right clicking it should you "This is your shop"
 
@@ -36,4 +36,4 @@ Right click will buy from the sign once.
 
 Left Click:
 Left click will sell to the sign once.
-Note: the amount of items bought or sold at once is dictated by the sign
+_**Note**: the amount of items bought or sold at once is dictated by the sign_
