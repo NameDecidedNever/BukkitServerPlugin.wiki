@@ -27,7 +27,7 @@ This is the hardest step. The sign can be placed on any side of the chest except
 
 **Line 4:** The cost to buy or sell this item. Separate prices with a ':' EXAMPLE: "B 5: 8 S" or "S8:B5" as long as their is a B and a number on one side and a S and a number on the other it will work.
 
-![](https://photos.app.goo.gl/ar81FKATGFmYesZN6)
+![An example Sign](http://i66.tinypic.com/15fswnd.png)
 
 After placing the sign your name on the sign should turn green to signify it working. Right clicking it should you "This is your shop"
 
