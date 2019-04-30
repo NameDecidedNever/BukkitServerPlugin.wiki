@@ -1,4 +1,4 @@
-# Sign shop Tutorial
+# Purpose
 This page will teach you everything you need to know about selling and buying items through signs.
 
 ## What is a sign shop?
@@ -27,11 +27,11 @@ This is the hardest step. The sign can be placed on any side of the chest except
 
 **Line 3:** The amount per sell or buy _(More than 1 will not double the cost)_
 
-**Line 4:** The cost to buy or sell this item. Separate prices with a ':' EXAMPLE: "B 5: 8 S" or "S8:B5" as long as their is a B and a number on one side and a S and a number on the other it will work.
+**Line 4:** The cost to buy or sell this item. Separate prices with a ':' EXAMPLE: "B 5: 8 S" or "S8:B5" as long as there is a B and a number on one side and an S and a number on the other it will work.
 
 ![An example Sign](http://i66.tinypic.com/15fswnd.png)
 
-After placing the sign your name on the sign should turn green to signify it working. Right clicking it should you "This is your shop"
+After placing the sign your name on the sign should turn green to signify it working. Right-clicking it should you "This is your shop"
 
 3. Fill the Chest
 
@@ -39,12 +39,12 @@ Put the items in the chest and you're done!
 
 ## Using a sign shop.
 
-**Right click:**
+**Right-click:**
 
-Right click will buy from the sign once.
+Right-click will buy from the sign once.
 
-**Left Click:**
+**Left-Click:**
 
-Left click will sell to the sign once.
+Left-click will sell to the sign once.
 
 _**Note**: the amount of items bought or sold at once is dictated by the sign_
