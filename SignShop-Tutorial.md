@@ -2,7 +2,7 @@
 This page will teach you everything you need to know about selling and buying items through signs.
 
 ## What is a sign shop?
-A sign shop is a sign placed on a chest that can sell items to players. They are placed on a chest and can be traded with even while the owner is offline.
+A sign shop is a sign placed on a chest that can sell items to players. They are placed on a chest and can be traded with even while the owner is offline. These can **ONLY** be placed in a market marked plot!
 
 ## Creating a sign shop.
 ### What you need:
@@ -13,7 +13,7 @@ A sign shop is a sign placed on a chest that can sell items to players. They are
 ### Setup
 1. The Chest
 
-This should be placed somewhere you can only access it. One side of it needs to be accessible for the sign.
+This should be placed somewhere you can only access it. One side of it needs to be accessible for the sign. These need to be placed in market plots! (Matthew's rules)
 
 ![Proper Chest Placment](http://i63.tinypic.com/zxpesj.png)
 
