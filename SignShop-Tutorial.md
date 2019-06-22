@@ -27,7 +27,7 @@ This is the hardest step. The sign can be placed on any side of the chest except
 
 **Line 3:** The amount per sell or buy _(More than 1 will not double the cost)_
 
-**Line 4:** The cost to buy or sell this item. Separate prices with a ':' EXAMPLE: "B 5: 8 S" or "S8:B5" as long as there is a B and a number on one side and an S and a number on the other it will work.
+**Line 4:** The cost to buy or sell this item. Separate prices with a ':' EXAMPLE: "B 5: 8 S" or "S8:B5" as long as there is a B and a number on one side or an S and a number on the other it will work. YOU ONLY NEED A BUY OR A SELL
 
 ![An example Sign](http://i66.tinypic.com/15fswnd.png)
 
