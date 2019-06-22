@@ -23,7 +23,7 @@ This is the hardest step. The sign can be placed on any side of the chest except
 
 **Line 1:** Your username OR account number (Not recommended you use this, don't share your account number with others)
 
-**Line 2:** The item you want to sell. Item names can be found [here](minecraft-ids.grahamedgecombe.com)
+**Line 2:** The item you want to sell. Item names can be found at: https://minecraft-ids.grahamedgecombe.com/
 
 **Line 3:** The amount per sell or buy _(More than 1 will not double the cost)_
 
